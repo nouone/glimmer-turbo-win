@@ -1,5 +1,14 @@
 # glimmer-turbo-win
 
+> **Used by Lamina.** [Lamina](https://github.com/nouone/Lamina), a local LLM server, uses glimmer-turbo as a plugin
+> library: it builds turbo into a DLL (`lamina-glimmer-turbo.dll`) and loads it to run Muse Glimmer 1.5. The adapter and
+> Lamina's own small patch are in the Lamina repo, under
+> [`engines/glimmer-turbo`](https://github.com/nouone/Lamina/tree/main/engines/glimmer-turbo), so nothing in turbo's
+> code is changed here. How to build, run and update it: [Lamina's Glimmer guide](https://github.com/nouone/Lamina/blob/main/docs/GLIMMER.md).
+>
+> This repo is a copy of [ApatheticMioz/glimmer-turbo-win](https://github.com/ApatheticMioz/glimmer-turbo-win), the
+> original project.
+
 [![CI](https://github.com/ApatheticMioz/glimmer-turbo-win/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ApatheticMioz/glimmer-turbo-win/actions/workflows/tests.yml)
 [![Release](https://img.shields.io/github/v/release/ApatheticMioz/glimmer-turbo-win?label=release)](https://github.com/ApatheticMioz/glimmer-turbo-win/releases/latest)
 [![Platform](https://img.shields.io/badge/Windows%2011-CUDA%2013.1%20sm__86-76B900)](scripts/build.ps1)
